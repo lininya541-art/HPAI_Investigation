@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HPAI Investigation 操作手冊｜App ＆ 網頁後台教學</title>
+  <meta name="description" content="高病原性家禽流行性感冒疫情調查系統（HPAI Investigation）iPad App 與網頁後台完整影音操作手冊，支援可切換字幕、播放調速與影片下載。">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky Top Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button id="mobileMenuBtn" class="icon-btn mobile-only" type="button" aria-label="開啟教學目錄" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span class="menu-btn-label">目錄</span>
+        </button>
+
+        <a href="#app-01" class="brand" id="brandHomeLink">
+          <img src="assets/logo.png" alt="HPAI Investigation Logo" class="brand-logo" width="42" height="42">
+          <div class="brand-text">
+            <span class="brand-title">HPAI Investigation 操作手冊</span>
+            <span class="brand-sub">高病原性家禽流行性感冒疫情調查系統</span>
+          </div>
+        </a>
+      </div>
+
+      <nav class="platform-tabs" role="tablist" aria-label="教學系統切換">
+        <button id="tabApp" class="platform-tab active" role="tab" aria-selected="true" data-platform="app" type="button">
+          <span class="tab-icon" aria-hidden="true">📱</span>
+          <span class="tab-label-full">iPad App 教學</span>
+          <span class="tab-label-short">App</span>
+          <span class="tab-badge" id="countApp">26</span>
+        </button>
+        <button id="tabWeb" class="platform-tab" role="tab" aria-selected="false" data-platform="web" type="button">
+          <span class="tab-icon" aria-hidden="true">💻</span>
+          <span class="tab-label-full">網頁後台教學</span>
+          <span class="tab-label-short">網頁版</span>
+          <span class="tab-badge" id="countWeb">15</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+
+  <!-- Main Workspace Layout -->
+  <div class="layout">
+    <!-- Left Navigation Sidebar (Desktop sticky / Mobile drawer) -->
+    <aside id="sidebar" class="sidebar" aria-label="教學章節目錄">
+      <div class="sidebar-top">
+        <div class="sidebar-head-row">
+          <div>
+            <h2 id="sidebarPlatformName" class="sidebar-title">iPad App 教學</h2>
+            <p id="sidebarPlatformDesc" class="sidebar-desc">載入目錄中…</p>
+          </div>
+          <button id="closeDrawerBtn" class="icon-btn mobile-only" type="button" aria-label="關閉目錄">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="searchInput" type="search" placeholder="搜尋功能名稱或關鍵字…" autocomplete="off" aria-label="搜尋教學項目">
+          <button id="clearSearchBtn" class="clear-search-btn" type="button" aria-label="清除搜尋" hidden>✕</button>
+        </div>
+      </div>
+
+      <nav id="chapterNav" class="chapter-nav"></nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="mainContent">
+      <!-- Mobile Quick Jump Selector -->
+      <div class="mobile-quick-jump mobile-only">
+        <label for="mobileTopicSelect" class="sr-only">快速切換教學項目</label>
+        <select id="mobileTopicSelect" class="mobile-select" aria-label="快速切換教學項目"></select>
+      </div>
+
+      <!-- Topic Header -->
+      <section class="topic-header">
+        <div class="breadcrumb">
+          <span id="bcPlatform" class="pill pill-navy">iPad App 教學</span>
+          <span class="bc-sep" aria-hidden="true">›</span>
+          <span id="bcChapter" class="bc-chapter">第一章：系統總覽與案件建立</span>
+        </div>
+        <div class="topic-title-row">
+          <h1 id="topicTitle" class="topic-title">載入中…</h1>
+          <span id="topicMeta" class="topic-meta"></span>
+        </div>
+      </section>
+
+      <!-- Video Player Card -->
+      <section class="player-card" aria-label="教學影片播放器">
+        <div class="video-stage" id="videoStage">
+          <video id="videoPlayer" controls playsinline preload="metadata" crossorigin="anonymous">
+            您的瀏覽器不支援 HTML5 影片播放，請改用右側下載按鈕觀看。
+          </video>
+        </div>
+
+        <!-- Dedicated Non-Obstructive Subtitle Bar (User Toggleable) -->
+        <div id="subtitleBar" class="subtitle-bar" aria-live="polite">
+          <span id="subtitleText" class="subtitle-text">點擊播放影片，此處將即時顯示操作步驟字幕</span>
+        </div>
+
+        <!-- Unified Toolbar: Subtitle Toggle + Speed Control + Download -->
+        <div class="player-toolbar">
+          <div class="toolbar-group">
+            <button id="toggleSubtitleBtn" class="ctrl-btn ctrl-btn-sub active" type="button" aria-pressed="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="M7 15h4M15 15h2M7 11h2M13 11h4"></path>
+              </svg>
+              <span id="toggleSubtitleLabel">字幕：開啟</span>
+            </button>
+          </div>
+
+          <div class="toolbar-group speed-group" role="group" aria-label="播放速度控制">
+            <span class="toolbar-label">播放速度</span>
+            <div class="speed-pills" id="speedPills">
+              <button type="button" class="speed-pill" data-speed="0.5">0.5x</button>
+              <button type="button" class="speed-pill" data-speed="0.75">0.75x</button>
+              <button type="button" class="speed-pill active" data-speed="1">1x</button>
+              <button type="button" class="speed-pill" data-speed="1.25">1.25x</button>
+              <button type="button" class="speed-pill" data-speed="1.5">1.5x</button>
+              <button type="button" class="speed-pill" data-speed="2">2x</button>
+            </div>
+          </div>
+
+          <div class="toolbar-group download-group">
+            <a id="downloadVideoBtn" class="ctrl-btn ctrl-btn-download" href="#" download>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span id="downloadVideoLabel">下載影片</span>
+            </a>
+            <a id="downloadVttBtn" class="ctrl-btn ctrl-btn-ghost" href="#" download title="下載 WebVTT 字幕檔">
+              字幕檔 (.vtt)
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Guide Details Grid: Purpose/Steps/Tip + Interactive Subtitle Timeline -->
+      <section class="details-grid">
+        <div class="info-card">
+          <div class="card-section">
+            <h2 class="section-badge badge-navy">功能說明</h2>
+            <p id="topicPurpose" class="purpose-text"></p>
+          </div>
+
+          <div class="card-section">
+            <h2 class="section-badge badge-teal">操作步驟</h2>
+            <ol id="topicSteps" class="steps-list"></ol>
+          </div>
+
+          <div class="tip-box" id="topicTipBox">
+            <span class="tip-icon" aria-hidden="true">💡</span>
+            <div>
+              <strong>小提醒：</strong>
+              <span id="topicTip"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card timeline-card">
+          <div class="timeline-head">
+            <h2 class="section-badge badge-slate">字幕時間軸</h2>
+            <span class="timeline-hint">點擊任一句可跳轉播放</span>
+          </div>
+          <ul id="cueList" class="cue-list"></ul>
+        </div>
+      </section>
+
+      <!-- Previous / Next Navigation -->
+      <nav class="pager" aria-label="上一則與下一則教學">
+        <button id="prevBtn" class="pager-btn pager-prev" type="button">
+          <span class="pager-dir">← 上一個功能</span>
+          <span id="prevTitle" class="pager-title"></span>
+        </button>
+        <button id="nextBtn" class="pager-btn pager-next" type="button">
+          <span class="pager-dir">下一個功能 →</span>
+          <span id="nextTitle" class="pager-title"></span>
+        </button>
+      </nav>
+
+      <!-- Footer with IP Attribution -->
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <img src="assets/logo.png" alt="HPAI Investigation Logo" class="footer-logo" width="32" height="32">
+            <div>
+              <div class="footer-title">HPAI Investigation 高病原性家禽流行性感冒疫情調查系統 操作手冊</div>
+              <div class="footer-meta">收錄 iPad App（26 支）與網頁後台（15 支）完整操作示範影片</div>
+            </div>
+          </div>
+          <div class="footer-ip" id="ipNotice">智財權隸屬於：防檢署動物防疫組 防控中心</div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
