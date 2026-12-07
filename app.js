@@ -41,7 +41,6 @@
   const speedPills = document.getElementById("speedPills");
   const downloadVideoBtn = document.getElementById("downloadVideoBtn");
   const downloadVideoLabel = document.getElementById("downloadVideoLabel");
-  const downloadVttBtn = document.getElementById("downloadVttBtn");
 
   const topicPurpose = document.getElementById("topicPurpose");
   const topicSteps = document.getElementById("topicSteps");
@@ -272,13 +271,10 @@
     // Ensure native track stays hidden outside fullscreen so it doesn't double-render
     requestAnimationFrame(() => syncNativeTrackMode());
 
-    // Download buttons
+    // Download button
     downloadVideoBtn.href = it.video;
     downloadVideoBtn.setAttribute("download", it.downloadName);
     downloadVideoLabel.textContent = `下載影片 (${it.sizeMb} MB)`;
-
-    downloadVttBtn.href = it.subtitle;
-    downloadVttBtn.setAttribute("download", it.downloadName.replace(/\.mp4$/i, ".vtt"));
 
     // Purpose, Steps, Tip
     topicPurpose.textContent = it.purpose;
@@ -487,3 +483,4 @@
 
   init();
 })();
+

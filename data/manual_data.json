@@ -1514,8 +1514,8 @@
             "PDF 完整呈現基本資料、訪視內容、建議 & 附件、配置圖、現場照片與電子簽章。"
           ],
           "tip": "下載完成後畫面上方將顯示「PDF 已下載」提示。",
-          "duration": 25.0,
-          "sizeMb": 0.82,
+          "duration": 21.0,
+          "sizeMb": 0.77,
           "video": "assets/videos/web_07.mp4",
           "downloadName": "HPAI_Web_07_單筆案件 PDF 報告下載.mp4",
           "subtitle": "assets/subtitles/web_07.vtt",
@@ -1533,7 +1533,7 @@
             },
             {
               "start": 12.17,
-              "end": 25.04,
+              "end": 21.04,
               "text": "PDF 顯示完整調查資料（包含基本資料、訪視內容與建議 & 附件）"
             }
           ]
@@ -1718,8 +1718,8 @@
             "點擊右上角「下載 CSV」匯出原始統計件數與百分比報表壓縮檔。"
           ],
           "tip": "下載的 PNG 圖檔可直接插入會議簡報或疫調分析報告中使用。",
-          "duration": 21.0,
-          "sizeMb": 0.71,
+          "duration": 19.9,
+          "sizeMb": 0.67,
           "video": "assets/videos/web_12.mp4",
           "downloadName": "HPAI_Web_12_統計圖表瀏覽、圖檔與 CSV 下載.mp4",
           "subtitle": "assets/subtitles/web_12.vtt",
@@ -1737,7 +1737,7 @@
             },
             {
               "start": 12.38,
-              "end": 20.95,
+              "end": 19.94,
               "text": "點擊頁面右上角「下載 CSV」可匯出統計原始數據壓縮檔檢視"
             }
           ]
@@ -1757,8 +1757,8 @@
             "頁面統計案件筆數與所有比例圖表即時重算更新，點「清除篩選」可恢復全部。"
           ],
           "tip": "套用篩選後點擊「圖表下載」或「下載 CSV」，將匯出該篩選條件下的統計結果。",
-          "duration": 20.9,
-          "sizeMb": 0.31,
+          "duration": 18.9,
+          "sizeMb": 0.18,
           "video": "assets/videos/web_13.mp4",
           "downloadName": "HPAI_Web_13_統計圖表多條件篩選.mp4",
           "subtitle": "assets/subtitles/web_13.vtt",
@@ -1776,7 +1776,7 @@
             },
             {
               "start": 12.0,
-              "end": 20.93,
+              "end": 18.87,
               "text": "也能指定「地區」或「禽種」，所有統計圖表與件數即時連動更新"
             }
           ]
@@ -1796,8 +1796,8 @@
             "依所選權限指派對應所屬「單位」後點擊「儲存」完成建立。"
           ],
           "tip": "為保護個資，帳號清單與彈窗中之帳號 E-mail 與姓名均已進行馬賽克處理。",
-          "duration": 21.1,
-          "sizeMb": 0.24,
+          "duration": 15.0,
+          "sizeMb": 0.08,
           "video": "assets/videos/web_14.mp4",
           "downloadName": "HPAI_Web_14_帳號管理：新增帳號與權限指派.mp4",
           "subtitle": "assets/subtitles/web_14.vtt",
@@ -1810,12 +1810,12 @@
             },
             {
               "start": 7.17,
-              "end": 11.94,
+              "end": 12.0,
               "text": "選擇「帳號權限」（防檢署總署／防檢署分署／地方防疫機關）"
             },
             {
-              "start": 11.94,
-              "end": 21.14,
+              "start": 12.0,
+              "end": 15.05,
               "text": "依所選權限指派對應所屬「單位」後點擊「儲存」完成建立"
             }
           ]
